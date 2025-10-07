@@ -1,0 +1,53 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#text {
+    color: whitesmoke;
+    text-shadow: ;
+    position: absolute;
+    font-size: 5rem;
+}
+
+header{
+    position:absolute;
+    top: 0;
+    left: 0;
+    width:100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index:100;
+}
+
+body{
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.parallax{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.parallax img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+}
+
+.sec{ 
+    position: relative;
+    background-color: #003329;
+    padding: 100px;
+    height: 100%;
+}
